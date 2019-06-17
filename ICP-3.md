@@ -34,5 +34,5 @@ The output Matrix 'P'
 ![](https://github.com/AnushaJasti/Big-Data-Programming-Hadoop/blob/master/ICP3/Documentation/output%20matrix.PNG?raw=true)
 
 ### References : 
-* https://lendap.wordpress.com/2015/02/16/matrix-multiplication-with-mapreduce/
 * https://stackoverflow.com/questions/9708427/hadoop-matrix-multiplication
+* https://stackoverflow.com/questions/10654120/error-could-not-find-or-load-main-class-in-intellij-ide
