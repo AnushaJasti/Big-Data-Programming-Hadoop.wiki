@@ -142,3 +142,5 @@ Class ID : 10
 ![](https://github.com/AnushaJasti/Big-Data-Programming-Hadoop/blob/master/ICP5/Documentation/Part%203/3-identify%20patterns%203.PNG?raw=true)
 ***
 ### References : 
+* https://www.tutorialspoint.com/sqoop/sqoop_quick_guide.htm
+* https://dzone.com/articles/sqoop-import-data-from-mysql-to-hive
