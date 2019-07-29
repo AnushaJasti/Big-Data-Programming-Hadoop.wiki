@@ -52,9 +52,6 @@ Class ID : 10
 ***
 
 ## Part 3 : Bonus
-* Partial Match : 
-<img src="" height="300" width="700">
-
 * Fuzzy Search : 
 <img src="" height="300" width="700">
 
