@@ -28,7 +28,8 @@ Class ID : 10
 <img src="https://github.com/AnushaJasti/Big-Data-Programming-Hadoop/blob/master/ICP6/Documentation/films-query4.PNG?raw=true" height="300" width="700">
 
 * Query 5 : 
-<img src="https://github.com/AnushaJasti/Big-Data-Programming-Hadoop/blob/master/ICP6/Documentation/films-query5.PNG?raw=true" height="300" width="700">
+
+![](https://github.com/AnushaJasti/Big-Data-Programming-Hadoop/blob/master/ICP6/Documentation/films-query5.PNG?raw=true)
 
 ***
 
