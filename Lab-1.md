@@ -27,8 +27,18 @@ Consider a dataset and perform 10 Hive queries using builtin functions.
 I considered the super-heroes dataset.
 
 ### Procedure : 
-<h4>Input : </h4>
-<h4>Output : </h4>
+
+![](https://github.com/AnushaJasti/Big-Data-Programming-Hadoop/blob/master/Lab1/Documentation/3/creation.PNG?raw=true)
+
+![](https://github.com/AnushaJasti/Big-Data-Programming-Hadoop/blob/master/Lab1/Documentation/3/load.PNG?raw=true)
+
+![](https://github.com/AnushaJasti/Big-Data-Programming-Hadoop/blob/master/Lab1/Documentation/3/describe.PNG?raw=true)
+
+* Query 1 : 
+* Query 2 :
+* Query 3 :
+* Query 4 :
+* Query 1 :    
 ***
 
 ## Part 4
