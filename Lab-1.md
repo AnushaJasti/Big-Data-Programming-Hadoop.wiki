@@ -7,8 +7,19 @@ Class ID : 10
 Implement MapReduce algorithm for finding Facebook common friends problem.
 
 ### Procedure : 
+
+![](https://github.com/AnushaJasti/Big-Data-Programming-Hadoop/blob/master/Lab1/Documentation/1/map.PNG?raw=true)
+
+![](https://github.com/AnushaJasti/Big-Data-Programming-Hadoop/blob/master/Lab1/Documentation/1/reduce.PNG?raw=true)
+
 <h4>Input : </h4>
+
+![](https://github.com/AnushaJasti/Big-Data-Programming-Hadoop/blob/master/Lab1/Documentation/1/input.PNG?raw=true)
+
 <h4>Output : </h4>
+
+![](https://github.com/AnushaJasti/Big-Data-Programming-Hadoop/blob/master/Lab1/Documentation/1/output.PNG?raw=true)
+
 ***
 
 ## Part 2
@@ -16,8 +27,21 @@ Implement MapReduce algorithm for finding Facebook common friends problem.
 Counting and Summing using MapReduce.
 
 ### Procedure : 
+
+![](https://github.com/AnushaJasti/Big-Data-Programming-Hadoop/blob/master/Lab1/Documentation/2/map.PNG?raw=true)
+
+![](https://github.com/AnushaJasti/Big-Data-Programming-Hadoop/blob/master/Lab1/Documentation/2/reduce.PNG?raw=true)
+
 <h4>Input : </h4>
+
+![](https://github.com/AnushaJasti/Big-Data-Programming-Hadoop/blob/master/Lab1/Documentation/2/input1.PNG?raw=true)
+
+![](https://github.com/AnushaJasti/Big-Data-Programming-Hadoop/blob/master/Lab1/Documentation/2/input2.PNG?raw=true)
+
 <h4>Output : </h4>
+
+![](https://github.com/AnushaJasti/Big-Data-Programming-Hadoop/blob/master/Lab1/Documentation/2/output.PNG?raw=true)
+
 ***
 
 ## Part 3
